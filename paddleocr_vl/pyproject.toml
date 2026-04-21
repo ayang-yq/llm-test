@@ -1,0 +1,19 @@
+[project]
+name = "paddleocr-vl"
+version = "0.1.0"
+description = "PaddleOCR-VL-1.5 OCR testing workspace"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.2.0",
+    "einops>=0.8.0",
+    "pillow>=11.0.0",
+    "protobuf>=7.0.0",
+    "sentencepiece>=0.2.0",
+    "torch>=2.5.0",
+    "torchvision>=0.26.0",
+    "transformers>=4.55.0,<5.0.0",
+]
+
+[dependency-groups]
+dev = []
